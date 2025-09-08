@@ -11,8 +11,8 @@ const Header = () => {
     setActiveNav(e.target.textContent);
   };
   return (
-    <div className="h-24 container my-10 ">
-      <div className="h-full flex items-center ">
+    <div className="h-[5rem] container my-[2rem] ">
+      <div className="h-full flex items-center text-white ">
         <div className="flex-1 flex relative ml-20">
           <Image alt="logo" src={logo} width={50} height={50} />
           <div className="w-[90%] border-b-[1px] border-b-gray-600 absolute top-6 left-26 z-10"></div>

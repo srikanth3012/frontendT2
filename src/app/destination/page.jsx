@@ -46,28 +46,28 @@ const Destination = () => {
     setDestination(data[e?.target?.textContent]);
   };
   return (
-    <div className="w-[100vw] container ">
+    <div className=" container ">
       <div className="fixed top-0 -z-10">
         <Image
           alt="destinationImage"
           src={destinationImage}
           width={300}
           height={300}
-          className="w-screen h-[800px]"
+          className="w-screen "
         />
       </div>
-      <div className="h-[500px] flex mx-32">
+      <div className=" flex mx-[10rem] text-white">
         <div className="flex flex-col w-full gap-x-20 relative">
           <div className="flex">
             <div className="flex-1 ">
-              <p className="text-2xl">
+              <p className="text-xl">
                 {" "}
                 <span className="text-gray-600">01 </span> PICK YOUR DESTINATION
               </p>
             </div>
 
             <div
-              className="flex-1 list-none flex gap-6 absolute top-24 right-[340px] hover:cursor-pointer"
+              className="flex-1 list-none flex gap-6 absolute top-[4rem] right-[9rem] hover:cursor-pointer"
               onClick={handleDestination}
             >
               {" "}

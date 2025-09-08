@@ -1,6 +1,6 @@
 "use client";
 import Image from "next/image";
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import crewImage from "../../../Assets/crew/background-crew-desktop.jpg";
 import Crews from "@/Components/Crews/Crews";
 import commanderImage from "../../../Assets/crew/image-douglas-hurley.webp";
@@ -39,6 +39,15 @@ const Crew = () => {
   let crew = 1;
   const [meetcrew, setMeetCrew] = useState(data[1]);
 
+  useEffect(()=>{
+    const timer=setInterval(()=>{
+      crew=crew !==4 ? crew+1 : 1
+      setMeetCrew(data[crew])
+    },2000)
+
+     return ()=>clearInterval(timer)
+  })
+
   const handleMeetCrew = (e) => {
     setMeetCrew(data[e.target.value]);
   };
@@ -56,7 +65,7 @@ const Crew = () => {
       </div>
       <div className="flex flex-col mx-44">
         <div className="flex-1 flex">
-          <h1 className="text-2xl ">02 MEET YOUR CREW</h1>
+          <h1 className="text-2xl text-white">02 MEET YOUR CREW</h1>
         </div>
         <div className="flex-1">
           <Crews meetcrew={meetcrew} />

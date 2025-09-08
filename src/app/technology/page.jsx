@@ -45,31 +45,31 @@ const Technology = () => {
       </div>
       <div className="flex flex-col ml-44">
         <div>
-          <h1 className="text-2xl">
+          <h1 className="text-[1.5rem] text-white">
             <span className="text-gray-500">03</span> SPACE LAUNCH 101
           </h1>
         </div>
         <div className="flex">
           <div
             onClick={handleTech}
-            className="flex flex-col flex-1 gap-6 list-none justify-center"
+            className="flex flex-col flex-1 gap-6 list-none justify-center text-white"
           >
             <li
-              className={`border-2 px-3 py-1 w-max rounded-full hover:bg-white/30 hover:text-black ${
+              className={`border-2 px-3 py-1 w-max rounded-full hover:bg-white/70 hover:text-black ${
                 tech?.id === 1 ? "bg-white text-black" : ""
               }`}
             >
               1
             </li>
             <li
-              className={`border-2 px-3 py-1 w-max rounded-full hover:bg-white/30 hover:text-black ${
+              className={`border-2 px-3 py-1 w-max rounded-full hover:bg-white/80 hover:text-black ${
                 tech?.id === 2 ? "bg-white text-black" : ""
               }`}
             >
               2
             </li>
             <li
-              className={`border-2 px-3 py-1 w-max rounded-full hover:bg-white/30 hover:text-black ${
+              className={`border-2 px-3 py-1 w-max rounded-full hover:bg-white/80 hover:text-black ${
                 tech?.id === 3 ? "bg-white text-black" : ""
               }`}
             >

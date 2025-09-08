@@ -4,13 +4,13 @@ import Moonlogo from "../../../Assets/destination/image-moon.webp";
 
 const Moon = ({ item }) => {
   return (
-    <div className="w-full h-full container flex gap-10 mt-10">
-      <div className="flex-6 flex justify-end items-center ">
+    <div className=" container flex gap-10 mt-[2.5rem]">
+      <div className="flex-6 flex justify-center items-center ">
         {" "}
-        <Image alt="moon" src={item?.imageSrc} width={400} height={300} />
+        <Image alt="moon" src={item?.imageSrc} width={400} height={300}  className="w-[20rem]" />
       </div>
       <div className="flex-6">
-        <div className="w-[450px] space-y-7 mt-20">
+        <div className="w-[28rem] space-y-[1rem] mt-[2rem]">
           <h1 className="text-7xl text-gray-200">{item?.name}</h1>
           <p className="text-sm text-gray-500 pb-5 border-b-1 border-gray-600 leading-[26px] ">
             {" "}
